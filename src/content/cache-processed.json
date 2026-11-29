@@ -1,5 +1,18 @@
 [
   {
+    "author": "Leo Ostera",
+    "category": "article",
+    "date_group": "29 Nov 2026",
+    "highlights": [],
+    "last_highlighted_at": null,
+    "last_moved_at": "2026-11-29T01:12:02.114Z",
+    "location": "archive",
+    "readwise_id": "01m8jdqr2e3cxeftkdh071awax",
+    "summary": "Riot is an actor-based system for running OCaml programs across multiple cores, but it faces challenges with scheduling, I/O, and adoption.  \nBuilding a reliable Riot ecosystem would require major changes to both OCaml and its tools.  \nThe author plans to pursue the idea as a new language, tentatively called RiotML.",
+    "title": "riot's dead, long live riot",
+    "url": "https://leostera.substack.com/p/riots-dead-long-live-riot"
+  },
+  {
     "author": "Leonardo de Moura",
     "category": "article",
     "date_group": "27 Nov 2026",
@@ -8794,9 +8807,11 @@
       "There is just one brief window every 26 months when travel between our two planets is feasible, and this constraint of orbital mechanics is so fundamental that we’ve known since Lindbergh crossed the Atlantic what a mission to Mars must look like.",
       "Before comparing the merits of each, it’s worth stressing what they have in common—both are *long*, more than double the absolute record for space flight (438 days), five times longer than anyone has remained in space without resupply (128 days), and about ten times humanity’s accumulated time beyond low Earth orbit (82 days).",
       "The effect of this no-abort condition is to make Mars mission design acutely risk-averse.",
-      "The bedrock axiom of reliability engineering—that complex designs can be partitioned into isolated subsystems with independent failure rates—does not hold for regenerative life support."
+      "The bedrock axiom of reliability engineering—that complex designs can be partitioned into isolated subsystems with independent failure rates—does not hold for regenerative life support.",
+      "A special case of the automation problem comes up on long-stay missions, when the orbiting spacecraft has to keep itself free of mold, fungus, and space raccoons for the year and a half that the crew are on the Martian surface. Anyone who owns a vacation home knows that this problem—called “quiescence” in the Mars literature—is already hard to solve on Earth.",
+      "Heavy ion radiation has biological effects that are not captured by the standard model of radiation damage to tissue. In particular, there is a class of phenomena called non-targeted effects (NTEs) that are known to damage cells far from the radiation track. This is a weird effect, like if found yourself hospitalized because your neighbor got hit by a car. It’s believed that NTEs disrupt epigenetic signaling mechanisms in cells, but the phenomenon is poorly understood."
     ],
-    "last_highlighted_at": "2026-11-27T20:44:03.194Z",
+    "last_highlighted_at": "2026-11-29T01:22:11.270Z",
     "last_moved_at": "2026-11-23T02:01:28.952Z",
     "location": "new",
     "readwise_id": "01m832623rry198jn1gkh4s4ky",
