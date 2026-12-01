@@ -10045,8 +10045,10 @@
     "author": "xnacly",
     "category": "article",
     "date_group": "16 Feb 2026",
-    "highlights": [],
-    "last_highlighted_at": null,
+    "highlights": [
+      "Vectors suck at growing a lot, because:\n\n1.  They have to allocate a new and larger block\n2.  They have to copy their contents to the new space\n3.  They require to “update” all references into the previous space to the new space\n4.  For large `mem::size_of::<T>()` / `sizeof(T)`, copies are costly and move a lot of memory\n\nOn the other hand, segmented lists suck due to:\n\n1.  The underlying storage being non-contiguous\n2.  Indexing requiring addition, subtraction and bitshifts for finding the segment and its offset\n\nThe tradeoff is yours to make. In C benchmarks for large and many AST nodes, segmented lists beat dynamic arrays by 2-4x."
+    ],
+    "last_highlighted_at": "2026-11-30T18:26:48.611Z",
     "last_moved_at": "2026-02-16T10:52:56.140Z",
     "location": "new",
     "readwise_id": "01khk19xycm8f8k7w4m2te2vmk",
