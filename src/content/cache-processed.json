@@ -1,5 +1,38 @@
 [
   {
+    "author": "Marc Brooker",
+    "category": "article",
+    "date_group": "02 Dec 2026",
+    "highlights": [],
+    "last_highlighted_at": null,
+    "last_moved_at": "2026-12-02T15:10:17.529Z",
+    "location": "archive",
+    "readwise_id": "01m8vmwshg5qe8w4a3yxencstj",
+    "summary": "The project uses specifications, formal proofs, model checking, and tests to make systems software more reliable. These tools check that the Rust code follows the intended rules, while relying on stated assumptions about the databases. The author’s main point is that advanced verification tools are now accessible even to developers who are not experts in them.",
+    "title": "A Correctness Approach for Modern Systems Software",
+    "url": "https://brooker.co.za/blog/2026/11/30/correctness.html"
+  },
+  {
+    "author": "Maciej Cegłowski",
+    "category": "article",
+    "date_group": "01 Dec 2026",
+    "highlights": [
+      "There is just one brief window every 26 months when travel between our two planets is feasible, and this constraint of orbital mechanics is so fundamental that we’ve known since Lindbergh crossed the Atlantic what a mission to Mars must look like.",
+      "Before comparing the merits of each, it’s worth stressing what they have in common—both are *long*, more than double the absolute record for space flight (438 days), five times longer than anyone has remained in space without resupply (128 days), and about ten times humanity’s accumulated time beyond low Earth orbit (82 days).",
+      "The effect of this no-abort condition is to make Mars mission design acutely risk-averse.",
+      "The bedrock axiom of reliability engineering—that complex designs can be partitioned into isolated subsystems with independent failure rates—does not hold for regenerative life support.",
+      "A special case of the automation problem comes up on long-stay missions, when the orbiting spacecraft has to keep itself free of mold, fungus, and space raccoons for the year and a half that the crew are on the Martian surface. Anyone who owns a vacation home knows that this problem—called “quiescence” in the Mars literature—is already hard to solve on Earth.",
+      "Heavy ion radiation has biological effects that are not captured by the standard model of radiation damage to tissue. In particular, there is a class of phenomena called non-targeted effects (NTEs) that are known to damage cells far from the radiation track. This is a weird effect, like if found yourself hospitalized because your neighbor got hit by a car. It’s believed that NTEs disrupt epigenetic signaling mechanisms in cells, but the phenomenon is poorly understood."
+    ],
+    "last_highlighted_at": "2026-11-29T01:22:11.270Z",
+    "last_moved_at": "2026-12-01T16:45:55.188Z",
+    "location": "archive",
+    "readwise_id": "01m832623rry198jn1gkh4s4ky",
+    "summary": "Traveling to Mars has strict timing and safety challenges that make missions complicated. Astronauts will face long journeys with no chance of rescue, increasing the risks involved. Preparing for a Mars mission will take many years of testing and planning to ensure crew safety and success.",
+    "title": "The Shape of a Mars Mission",
+    "url": "https://idlewords.com/2025/02/the_shape_of_a_mars_mission.htm"
+  },
+  {
     "author": "Leo Ostera",
     "category": "article",
     "date_group": "29 Nov 2026",
@@ -115,7 +148,7 @@
     "location": "archive",
     "readwise_id": "01knsgr30eawm987kd0mn3zw25",
     "summary": "India’s Prototype Fast Breeder Reactor at Kalpakkam reached first criticality on April 6, 2026, marking a major step in its nuclear program. This reactor uses advanced technology to produce more fuel than it consumes, moving India toward energy independence. The success opens the way for more fast breeder reactors and growth in India’s nuclear capacity by 2047.",
-    "title": "Breaking news: The Prototype Fast Breeder Reactor at Kalpakkam achieves first criticality",
+    "title": "Prototype Fast Breeder Reactor at Kalpakkam achieves first criticality",
     "url": "https://theclimatedesk.substack.com/p/breaking-news-the-prototype-fast"
   },
   {
@@ -8811,26 +8844,6 @@
     "summary": "Lore stores file content as immutable, deduplicated pieces and keeps branch pointers in a separate mutable store. Its version control features build on this storage, but other applications can use the storage alone. Changes are written first, then a single pointer update publishes them atomically.",
     "title": "The Lore Version Control System¶",
     "url": "https://epicgames.github.io/lore/explanation/system-design/"
-  },
-  {
-    "author": "Maciej Cegłowski",
-    "category": "article",
-    "date_group": "23 Nov 2026",
-    "highlights": [
-      "There is just one brief window every 26 months when travel between our two planets is feasible, and this constraint of orbital mechanics is so fundamental that we’ve known since Lindbergh crossed the Atlantic what a mission to Mars must look like.",
-      "Before comparing the merits of each, it’s worth stressing what they have in common—both are *long*, more than double the absolute record for space flight (438 days), five times longer than anyone has remained in space without resupply (128 days), and about ten times humanity’s accumulated time beyond low Earth orbit (82 days).",
-      "The effect of this no-abort condition is to make Mars mission design acutely risk-averse.",
-      "The bedrock axiom of reliability engineering—that complex designs can be partitioned into isolated subsystems with independent failure rates—does not hold for regenerative life support.",
-      "A special case of the automation problem comes up on long-stay missions, when the orbiting spacecraft has to keep itself free of mold, fungus, and space raccoons for the year and a half that the crew are on the Martian surface. Anyone who owns a vacation home knows that this problem—called “quiescence” in the Mars literature—is already hard to solve on Earth.",
-      "Heavy ion radiation has biological effects that are not captured by the standard model of radiation damage to tissue. In particular, there is a class of phenomena called non-targeted effects (NTEs) that are known to damage cells far from the radiation track. This is a weird effect, like if found yourself hospitalized because your neighbor got hit by a car. It’s believed that NTEs disrupt epigenetic signaling mechanisms in cells, but the phenomenon is poorly understood."
-    ],
-    "last_highlighted_at": "2026-11-29T01:22:11.270Z",
-    "last_moved_at": "2026-11-23T02:01:28.952Z",
-    "location": "new",
-    "readwise_id": "01m832623rry198jn1gkh4s4ky",
-    "summary": "Traveling to Mars has strict timing and safety challenges that make missions complicated. Astronauts will face long journeys with no chance of rescue, increasing the risks involved. Preparing for a Mars mission will take many years of testing and planning to ensure crew safety and success.",
-    "title": "The Shape of a Mars Mission",
-    "url": "https://idlewords.com/2025/02/the_shape_of_a_mars_mission.htm"
   },
   {
     "author": "Martin Kleppmann",
