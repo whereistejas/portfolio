@@ -8807,6 +8807,32 @@
     "url": "https://nabeelqu.co/advice"
   },
   {
+    "author": "Michael Nielsen",
+    "category": "article",
+    "date_group": "04 Dec 2026",
+    "highlights": [],
+    "last_highlighted_at": null,
+    "last_moved_at": "2026-12-04T00:13:58.440Z",
+    "location": "new",
+    "readwise_id": "01m8z6d3s85z84c0rav7w9rdra",
+    "summary": "Powerful technologies can bring great benefits, but also create new dangers we may not foresee. AI could speed up both progress and the discovery of threats that are hard to contain. We need strong institutions and safety measures to help guide that progress and protect society.",
+    "title": "Which Future?",
+    "url": "https://michaelnotebook.com/whichfuture/index.html"
+  },
+  {
+    "author": "Writer",
+    "category": "article",
+    "date_group": "03 Dec 2026",
+    "highlights": [],
+    "last_highlighted_at": null,
+    "last_moved_at": "2026-12-03T02:06:57.407Z",
+    "location": "new",
+    "readwise_id": "01m8wtf8vzevbcbmc6abkzxvmd",
+    "summary": "Earth seems to have developed intelligent life unusually early compared with the universe’s long future. The model suggests that some civilizations expand rapidly and claim habitable planets, preventing later civilizations from arising. This could explain why we seem early and why we have not seen aliens.",
+    "title": "Robin Hanson's Grabby Aliens model explained - part 1",
+    "url": "https://www.lesswrong.com/posts/RrG8F9SsfpEk9P8yi/robin-hanson-s-grabby-aliens-model-explained-part-1"
+  },
+  {
     "author": "ClaireZabel",
     "category": "article",
     "date_group": "30 Nov 2026",
@@ -9213,16 +9239,18 @@
     "url": "https://www.eff-lang.org/handlers-tutorial.pdf"
   },
   {
-    "author": "Robin Hanson",
+    "author": "",
     "category": "article",
     "date_group": "15 Nov 2026",
-    "highlights": [],
-    "last_highlighted_at": null,
+    "highlights": [
+      "All known life seems to have a \"dispersal phase\" to encourage colonization, with non-trivial mutations and sexual mixing to encourage exploration of new technologies"
+    ],
+    "last_highlighted_at": "2026-12-03T18:20:46.915Z",
     "last_moved_at": "2026-11-15T02:20:53.352Z",
     "location": "new",
     "readwise_id": "01m7eg3v776r5e8r0k5a51y5je",
     "summary": "Humanity faces a challenging barrier, known as the Great Filter, which may impact our ability to expand and thrive in the universe. The lack of evidence of extraterrestrial life raises questions about our own future prospects. Researchers explore the possibility of a significant filter between dead matter and intelligent life, shedding light on humanity's evolutionary path.",
-    "title": "The Great Filter - Are We Almost Past It?",
+    "title": "The Great Filter",
     "url": "http://mason.gmu.edu/~rhanson/greatfilter.html"
   },
   {
