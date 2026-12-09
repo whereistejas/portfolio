@@ -8807,6 +8807,19 @@
     "url": "https://nabeelqu.co/advice"
   },
   {
+    "author": "GNU Make",
+    "category": "article",
+    "date_group": "09 Dec 2026",
+    "highlights": [],
+    "last_highlighted_at": null,
+    "last_moved_at": "2026-12-09T01:03:49.326Z",
+    "location": "new",
+    "readwise_id": "01m9c57zjegpfq1zvhd12aymy7",
+    "summary": "The GNU make jobserver allows multiple commands to run in parallel while limiting the number of concurrent jobs. It uses a pipe to manage job tokens, ensuring that only a set number of jobs run at any time across different instances of make. This implementation improves efficiency in handling independent tasks during builds.",
+    "title": "Jobserver Implementation",
+    "url": "https://make.mad-scientist.net/papers/jobserver-implementation/"
+  },
+  {
     "author": "Michael Nielsen",
     "category": "article",
     "date_group": "04 Dec 2026",
