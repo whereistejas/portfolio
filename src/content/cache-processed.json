@@ -1,5 +1,18 @@
 [
   {
+    "author": "Robert Kanigel",
+    "category": "pdf",
+    "date_group": "14 Dec 2026",
+    "highlights": [],
+    "last_highlighted_at": null,
+    "last_moved_at": "2026-12-14T01:13:27.332Z",
+    "location": "archive",
+    "readwise_id": "01k8v462dhfdjs637ryjkycf8e",
+    "summary": "The passage discusses the relationship between scientists Julius Axelrod and Bernard Beryl Brodie, focusing on Axelrod's journey from being seen as Brodie's technician to becoming a respected scientist in his own right. The text also mentions Axelrod's groundbreaking work on drug metabolism and his eventual Nobel Prize win.",
+    "title": "Apprentice To Genius: The Making Of A Scientific Dynasty",
+    "url": "https://readwise.io/reader/document_raw_content/25082569"
+  },
+  {
     "author": "Marc Brooker",
     "category": "article",
     "date_group": "02 Dec 2026",
@@ -8807,6 +8820,53 @@
     "url": "https://nabeelqu.co/advice"
   },
   {
+    "author": "George Mack",
+    "category": "article",
+    "date_group": "14 Dec 2026",
+    "highlights": [
+      "High agency states you’re a tap. You look in the mirror and see a giant tap staring back at you.",
+      "Don’t put any adult on a pedestal. Kill your gurus. A more useful belief: The 'adults' aren’t going to save you — they don’t even exist.",
+      "If you’re hiding your weird individualism to make the tribe like you, remember: They’ll soon forget everything you did or said.",
+      "The vague trap hides from agency by never defining the problem, let alone a solution. It lives on vague fluffy thoughts.\n\nThe person in the vague trap often spends countless hours thinking — without once thinking clearly.",
+      "Write your thoughts down. Draw the problem. Use a whiteboard. Create a spreadsheet. Talk out loud to a smart person. Go for a walk or run with a specific question.\n\nThe act of transforming out of your head to another medium acts like a filtration system, removing the vague mud from your thinking.\n\nEach time you transform your thoughts out of your head, keep trying to refine problems and solutions in the simplest, clearest, most specific language possible.\n\nAs you transform out of your head, remember: The vague trap is often downstream from vague questions.",
+      "Vague question: *What career should I choose?*\n\n*‍*Specific question: *What does my dream week look like hour by hour? What does my nightmare week look like hour by hour? What’s the gap between my current week and the dream/nightmare week?*",
+      "When I’m stuck on a problem and need their help, I take the time to write a good description of my dilemma, before reaching out to them. I summarize the context, the problem, my options, and my thoughts on each. I make it as succinct as possible so as not to waste their time."
+    ],
+    "last_highlighted_at": "2026-12-14T10:15:20.748Z",
+    "last_moved_at": "2026-12-14T01:26:18.948Z",
+    "location": "new",
+    "readwise_id": "01m9s2grj4f9drkq8wkc6atcw6",
+    "summary": "High agency is the ability to solve problems effectively and take action, even in difficult situations. It combines clear thinking, a bias to act, and a willingness to disagree with the norm. People with high agency creatively navigate challenges and embrace their uniqueness, often leading to extraordinary outcomes.",
+    "title": "High Agency\nIn 30 Minutes",
+    "url": "https://www.highagency.com/"
+  },
+  {
+    "author": "ALEXANDER",
+    "category": "article",
+    "date_group": "14 Dec 2026",
+    "highlights": [],
+    "last_highlighted_at": null,
+    "last_moved_at": "2026-12-14T01:26:04.316Z",
+    "location": "new",
+    "readwise_id": "01m9s2ga8w05ck6327vv9ha2n7",
+    "summary": "Clear communication comes from clear thinking, not fancy words. Read good writing, write often, and speak slowly to improve. Practicing every day helps you share ideas with confidence and grace.",
+    "title": "How to Articulate Your Thoughts Better Than 99% of People",
+    "url": "https://alexanderomance.substack.com/p/how-to-articulate-your-thoughts-better"
+  },
+  {
+    "author": "Adrian Tchaikovsky",
+    "category": "epub",
+    "date_group": "14 Dec 2026",
+    "highlights": [],
+    "last_highlighted_at": null,
+    "last_moved_at": "2026-12-14T00:19:11.028Z",
+    "location": "new",
+    "readwise_id": "01m9rynt99jpzb55xd63a9q6rq",
+    "summary": "Award-winning author Adrian Tchaikovsky’s Made Things is a dark yet whimsical fantasy tale full of magic, half-mages and puppet companions. Includes the bonus short story ‘Precious Little Things’!In a city built on secrets, the smallest thieves cast the longest shadows.Welcome to Fountains Parish – a cesspit of trade and crime, where hope rots like week-old bread. Coppelia is a street thief and trickster with a small talent for magic. She also has a hidden advantage: a crew of tiny, living puppet companions, some made of wood and some of metal. They don't entirely trust her, but together they survive the cobbled slums.But survival is no longer enough when a local crime lord coerces Coppelia into a high-stakes heist – breaking into a mage’s palace. It could make her fortune, or ruin her entirely. But as their plans progress, a secret emerges which changes everything. Suddenly, Coppelia and her companions aren't just fighting for a payday. They’re the only thing standing between the great city and its destruction.* * *‘One of the best storytellers in the business’– John Scalzi, author of Old Man’s War ‘Made Things is a thrilling parable about the abuse of power’– The Guardian‘The dashingly roguish cast, clever prose and well-placed moments of heartfelt emotion are sure to delight’– Publishers Weekly‘Intriguing, evocative imagery and quirky characters’– SFX Magazine",
+    "title": "Made Things",
+    "url": "private://read/01m9rynt99jpzb55xd63a9q6rq"
+  },
+  {
     "author": "GNU Make",
     "category": "article",
     "date_group": "09 Dec 2026",
@@ -9078,19 +9138,6 @@
     "summary": "I’m not sure whether this has been true in the past, but it certainly isn’t true now. Each LLVM release is a few percent slower than the last.",
     "title": "Make LLVM fast again",
     "url": "https://www.npopov.com/2020/05/10/Make-LLVM-fast-again.html"
-  },
-  {
-    "author": "Anne Applebaum",
-    "category": "article",
-    "date_group": "20 Nov 2026",
-    "highlights": [],
-    "last_highlighted_at": null,
-    "last_moved_at": "2026-11-20T02:04:48.821Z",
-    "location": "new",
-    "readwise_id": "01m7vb609nd6kaz5vb95vtty78",
-    "summary": "The U.S. is controlling Venezuela’s oil and mineral sales while working with figures from the ruling regime. Many Venezuelans fear this deal will enrich powerful people without bringing real change. They want a legitimate government, elections, and a peaceful path to democracy.",
-    "title": "What the U.S. Is Really Doing in Venezuela",
-    "url": "https://www.theatlantic.com/magazine/2026/12/trump-oil-venezuela-exploitation/689033/"
   },
   {
     "author": "Brian Patrick Eha",
@@ -9415,19 +9462,6 @@
     "url": "https://cliffle.com/blog/rust-typestate/"
   },
   {
-    "author": "Charity Majors",
-    "category": "article",
-    "date_group": "05 Jun 2026",
-    "highlights": [],
-    "last_highlighted_at": null,
-    "last_moved_at": "2026-06-05T00:37:51.177Z",
-    "location": "new",
-    "readwise_id": "01ktake10kb50w7m9a7hkfyt2y",
-    "summary": "AI brings big opportunities but also real risks that both enthusiasts and skeptics see. Teams must work together, sharing wins and costs, to handle AI like an engineering problem. Trust, discipline, and clear communication are key to navigating AI’s fast changes and keeping teams strong.",
-    "title": "AI enthusiasts are in a race against time, AI skeptics are in a race against entropy",
-    "url": "https://charitydotwtf.substack.com/p/ai-enthusiasts-are-in-a-race-against?r=1gvqcg&utm_medium=ios&triedRedirect=true"
-  },
-  {
     "author": "John C. Reynolds",
     "category": "pdf",
     "date_group": "03 Jun 2026",
@@ -9619,8 +9653,10 @@
     "author": "Brian Potter",
     "category": "article",
     "date_group": "30 Apr 2026",
-    "highlights": [],
-    "last_highlighted_at": null,
+    "highlights": [
+      "“Heavy” crude oils, found in places like Canada’s oil sands, will have more heavy molecules, while “light” crude oils found in places like Saudi Arabia’s Ghawar field will have more light molecules. “Sweet” crudes, like the crudes extracted from the Brent oil field in the North Sea, have lower sulfur content, while “sour crudes,” like some of the crudes extracted from the Gulf of Mexico, have greater sulfur content."
+    ],
+    "last_highlighted_at": "2026-12-14T00:59:11.814Z",
     "last_moved_at": "2026-04-30T15:19:47.569Z",
     "location": "new",
     "readwise_id": "01kqffk13js7t5d80scx2xgyc2",
@@ -9666,19 +9702,6 @@
     "summary": "The article elaborates on the concept of living in a dream mashup of current situations and past emotional meanings, likening it to dreaming of being at school on a boat. It discusses emotional flashbacks, transformational vs. counteractive approaches, and ways to navigate emotional responses in oneself and others. The importance of understanding emotional cognition and trust-building is highlighted.",
     "title": "Dream Mashups",
     "url": "https://malcolmocean.com/2021/06/dream-mashups/"
-  },
-  {
-    "author": "Ethan Mollick",
-    "category": "article",
-    "date_group": "24 Apr 2026",
-    "highlights": [],
-    "last_highlighted_at": null,
-    "last_moved_at": "2026-04-24T11:00:48.625Z",
-    "location": "new",
-    "readwise_id": "01kpzjcgbjgw16p83vet8m467d",
-    "summary": "GPT-5.5 is a big step forward in AI, showing faster and smarter abilities than before. It can create complex projects like academic papers and roleplaying games with minimal help. However, AI still struggles with creative writing and some ideas are not very interesting yet.",
-    "title": "Sign of the future: GPT-5.5",
-    "url": "https://www.oneusefulthing.org/p/sign-of-the-future-gpt-55"
   },
   {
     "author": "Dynomight",
@@ -9770,19 +9793,6 @@
     "summary": "The Python interpreter processes code by first converting it into bytecode through lexing, parsing, and compiling. It uses a stack to execute instructions, such as adding numbers and printing results. This simple interpreter can be expanded to handle more complex operations, including loops and conditionals.",
     "title": "A Python Interpreter Written in Python",
     "url": "https://aosabook.org/en/500L/a-python-interpreter-written-in-python.html"
-  },
-  {
-    "author": "John Maynard Keynes",
-    "category": "article",
-    "date_group": "16 Apr 2026",
-    "highlights": [],
-    "last_highlighted_at": null,
-    "last_moved_at": "2026-04-16T16:10:53.445Z",
-    "location": "new",
-    "readwise_id": "01kpbgyh45chf0t20n09tzsf1j",
-    "summary": "Newton was a deeply secretive and intense thinker who used strong mental focus to solve problems. He mixed science with mystical beliefs and kept many private writings about his unusual ideas. Later in life, he became the famous rational scientist we know, hiding much of his early, secret work.",
-    "title": "Newton, the Man",
-    "url": "https://mathshistory.st-andrews.ac.uk/Extras/Keynes_Newton/"
   },
   {
     "author": "Alex Chi Z",
@@ -9915,19 +9925,6 @@
     "summary": "The author created a tail-call interpreter in Rust using the new nightly feature \"become\" to optimize function calls without adding to the stack. This approach lets the CPU state stay in registers and makes opcode dispatch faster, similar to hand-written assembly but easier to maintain. Benchmarks show this Rust implementation outperforms even the author's hand-coded assembly on an M1 MacBook.",
     "title": "A tail-call interpreter in (nightly) Rust",
     "url": "https://www.mattkeeter.com/blog/2026-04-05-tailcall/"
-  },
-  {
-    "author": "David Mohl",
-    "category": "article",
-    "date_group": "10 Apr 2026",
-    "highlights": [],
-    "last_highlighted_at": null,
-    "last_moved_at": "2026-04-10T13:36:16.166Z",
-    "location": "new",
-    "readwise_id": "01knvsq3969f2hj7w24cx1kx1s",
-    "summary": "The author prefers the Model Context Protocol (MCP) over Skills for connecting AI to services because MCP offers seamless, remote access without installing extra tools. Skills are useful for teaching knowledge but often require clunky command-line interfaces that limit usability. Combining MCP as a connector and Skills as a knowledge layer creates a smoother, more practical AI integration experience.",
-    "title": "I Still Prefer MCP Over Skills",
-    "url": "https://david.coffee/i-still-prefer-mcp-over-skills/"
   },
   {
     "author": "Adolfo Ochagavía",
