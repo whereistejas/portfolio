@@ -1,5 +1,18 @@
 [
   {
+    "author": "Tumblr",
+    "category": "article",
+    "date_group": "14 Dec 2026",
+    "highlights": [],
+    "last_highlighted_at": null,
+    "last_moved_at": "2026-12-14T22:53:12.005Z",
+    "location": "archive",
+    "readwise_id": "01m9vc50gxd40q0zbevn0wc67b",
+    "summary": "The C# and VB.Net compilers used too much memory when folding long strings. They now use ropes, which join strings with little extra memory. The author says compiler writers should use this approach.",
+    "title": "Accidentally Quadratic Constant Folding",
+    "url": "https://accidentallyquadratic.tumblr.com/post/187336866277/accidentally-quadratic-constant-folding"
+  },
+  {
     "author": "Robert Kanigel",
     "category": "pdf",
     "date_group": "14 Dec 2026",
@@ -8818,6 +8831,19 @@
     "summary": "Starting your day with a productive task boosts your energy and sets a positive tone for the rest of the day. Avoid checking social media in the morning, as it can drain your motivation and energy. Consistency in doing one important thing each day is key to maintaining productivity and overall well-being.",
     "title": "Advice That Actually Worked For Me",
     "url": "https://nabeelqu.co/advice"
+  },
+  {
+    "author": "Brian Potter",
+    "category": "article",
+    "date_group": "14 Dec 2026",
+    "highlights": [],
+    "last_highlighted_at": null,
+    "last_moved_at": "2026-12-14T13:11:00.483Z",
+    "location": "new",
+    "readwise_id": "01m9tav3444s768fjry4yqzzja",
+    "summary": "Technology can be seen as a tree of choices, where each working invention is one path through many options. Scientific knowledge helps researchers rule out weak options and find promising ones more efficiently. Smart planning also reduces the cost and risk of testing new ideas.",
+    "title": "The Structure of Technological Search",
+    "url": "https://www.construction-physics.com/p/the-structure-of-technological-search"
   },
   {
     "author": "George Mack",
