@@ -1,5 +1,26 @@
 [
   {
+    "author": "George Mack",
+    "category": "article",
+    "date_group": "19 Dec 2026",
+    "highlights": [
+      "High agency states you’re a tap. You look in the mirror and see a giant tap staring back at you.",
+      "Don’t put any adult on a pedestal. Kill your gurus. A more useful belief: The 'adults' aren’t going to save you — they don’t even exist.",
+      "If you’re hiding your weird individualism to make the tribe like you, remember: They’ll soon forget everything you did or said.",
+      "The vague trap hides from agency by never defining the problem, let alone a solution. It lives on vague fluffy thoughts.\n\nThe person in the vague trap often spends countless hours thinking — without once thinking clearly.",
+      "Write your thoughts down. Draw the problem. Use a whiteboard. Create a spreadsheet. Talk out loud to a smart person. Go for a walk or run with a specific question.\n\nThe act of transforming out of your head to another medium acts like a filtration system, removing the vague mud from your thinking.\n\nEach time you transform your thoughts out of your head, keep trying to refine problems and solutions in the simplest, clearest, most specific language possible.\n\nAs you transform out of your head, remember: The vague trap is often downstream from vague questions.",
+      "Vague question: *What career should I choose?*\n\n*‍*Specific question: *What does my dream week look like hour by hour? What does my nightmare week look like hour by hour? What’s the gap between my current week and the dream/nightmare week?*",
+      "When I’m stuck on a problem and need their help, I take the time to write a good description of my dilemma, before reaching out to them. I summarize the context, the problem, my options, and my thoughts on each. I make it as succinct as possible so as not to waste their time."
+    ],
+    "last_highlighted_at": "2026-12-14T10:15:20.748Z",
+    "last_moved_at": "2026-12-19T17:49:51.357Z",
+    "location": "archive",
+    "readwise_id": "01m9s2grj4f9drkq8wkc6atcw6",
+    "summary": "High agency is the ability to solve problems effectively and take action, even in difficult situations. It combines clear thinking, a bias to act, and a willingness to disagree with the norm. People with high agency creatively navigate challenges and embrace their uniqueness, often leading to extraordinary outcomes.",
+    "title": "High Agency\nIn 30 Minutes",
+    "url": "https://www.highagency.com/"
+  },
+  {
     "author": "Tumblr",
     "category": "article",
     "date_group": "14 Dec 2026",
@@ -8833,6 +8854,19 @@
     "url": "https://nabeelqu.co/advice"
   },
   {
+    "author": "With Contributions",
+    "category": "article",
+    "date_group": "20 Dec 2026",
+    "highlights": [],
+    "last_highlighted_at": null,
+    "last_moved_at": "2026-12-20T04:04:31.013Z",
+    "location": "new",
+    "readwise_id": "01ma8syr55q3d7ypw7amfyyjpz",
+    "summary": "The untyped lambda calculus needs a domain that behaves like a space of functions from itself to itself. The simplest solution contains only one value, so the text builds a richer domain using increasingly detailed approximations. It then sketches how to translate between this domain and functions on it.",
+    "title": "Against Curry-Howard Mysticism",
+    "url": "https://liamoc.net/forest/loc-000S/"
+  },
+  {
     "author": "Brian Potter",
     "category": "article",
     "date_group": "14 Dec 2026",
@@ -8844,27 +8878,6 @@
     "summary": "Technology can be seen as a tree of choices, where each working invention is one path through many options. Scientific knowledge helps researchers rule out weak options and find promising ones more efficiently. Smart planning also reduces the cost and risk of testing new ideas.",
     "title": "The Structure of Technological Search",
     "url": "https://www.construction-physics.com/p/the-structure-of-technological-search"
-  },
-  {
-    "author": "George Mack",
-    "category": "article",
-    "date_group": "14 Dec 2026",
-    "highlights": [
-      "High agency states you’re a tap. You look in the mirror and see a giant tap staring back at you.",
-      "Don’t put any adult on a pedestal. Kill your gurus. A more useful belief: The 'adults' aren’t going to save you — they don’t even exist.",
-      "If you’re hiding your weird individualism to make the tribe like you, remember: They’ll soon forget everything you did or said.",
-      "The vague trap hides from agency by never defining the problem, let alone a solution. It lives on vague fluffy thoughts.\n\nThe person in the vague trap often spends countless hours thinking — without once thinking clearly.",
-      "Write your thoughts down. Draw the problem. Use a whiteboard. Create a spreadsheet. Talk out loud to a smart person. Go for a walk or run with a specific question.\n\nThe act of transforming out of your head to another medium acts like a filtration system, removing the vague mud from your thinking.\n\nEach time you transform your thoughts out of your head, keep trying to refine problems and solutions in the simplest, clearest, most specific language possible.\n\nAs you transform out of your head, remember: The vague trap is often downstream from vague questions.",
-      "Vague question: *What career should I choose?*\n\n*‍*Specific question: *What does my dream week look like hour by hour? What does my nightmare week look like hour by hour? What’s the gap between my current week and the dream/nightmare week?*",
-      "When I’m stuck on a problem and need their help, I take the time to write a good description of my dilemma, before reaching out to them. I summarize the context, the problem, my options, and my thoughts on each. I make it as succinct as possible so as not to waste their time."
-    ],
-    "last_highlighted_at": "2026-12-14T10:15:20.748Z",
-    "last_moved_at": "2026-12-14T01:26:18.948Z",
-    "location": "new",
-    "readwise_id": "01m9s2grj4f9drkq8wkc6atcw6",
-    "summary": "High agency is the ability to solve problems effectively and take action, even in difficult situations. It combines clear thinking, a bias to act, and a willingness to disagree with the norm. People with high agency creatively navigate challenges and embrace their uniqueness, often leading to extraordinary outcomes.",
-    "title": "High Agency\nIn 30 Minutes",
-    "url": "https://www.highagency.com/"
   },
   {
     "author": "ALEXANDER",
@@ -9969,8 +9982,10 @@
     "author": "GeneSmith",
     "category": "article",
     "date_group": "08 Apr 2026",
-    "highlights": [],
-    "last_highlighted_at": null,
+    "highlights": [
+      "One of the interesting things about embryo screening is that average risk reduction doesn't always tell you the full story. Sometimes the risk reduction can be substantially larger or smaller than the numbers might suggest."
+    ],
+    "last_highlighted_at": "2026-12-19T18:02:28.920Z",
     "last_moved_at": "2026-04-08T13:43:50.122Z",
     "location": "new",
     "readwise_id": "01knpnbgka51mz9vqbaz98k084",
@@ -10045,21 +10060,6 @@
     "summary": "Rust enforces coherence and orphan rules to ensure trait implementations do not conflict or cause unsoundness across crates. Introducing incoherent traits and explicit trait impl naming allows overlapping implementations while keeping type safety. This approach helps manage complex trait bounds and ecosystem compatibility without breaking Rust’s soundness guarantees.",
     "title": "An Incoherent Rust",
     "url": "https://www.boxyuwu.blog/posts/an-incoherent-rust/"
-  },
-  {
-    "author": "Matt Beard",
-    "category": "article",
-    "date_group": "21 Mar 2026",
-    "highlights": [
-      "Skills are not passive objects in the minds that carry them."
-    ],
-    "last_highlighted_at": "2026-11-23T02:14:03.362Z",
-    "last_moved_at": "2026-03-21T23:17:07.623Z",
-    "location": "new",
-    "readwise_id": "01km9b09zy8dcjkarnybh8jxqy",
-    "summary": "Your work shapes your habits, values, and the way you see others. Choose a career and community that reward qualities you want to grow, like empathy and clear thinking. Consider these factors alongside practical needs, since work doesn’t have to be your only source of meaning.",
-    "title": "Your Work Will Change You Whether You Like It Or Not",
-    "url": "https://thatvastvariety.substack.com/p/your-work-will-change-you-whether?r=1gvqcg&utm_medium=ios&triedRedirect=true"
   },
   {
     "author": "Andre Weissflog",
