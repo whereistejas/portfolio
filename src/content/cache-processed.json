@@ -1,5 +1,23 @@
 [
   {
+    "author": "Brie Wolfson",
+    "category": "article",
+    "date_group": "21 Dec 2026",
+    "highlights": [
+      "The Silicon Valley spirit has always been about thinking big, moving fast, delivering impact, and doing things our own way. But I fear this game is getting the best of us.",
+      "What strikes me about this way of building a company is its honesty: letting ambition grow alongside contact with the market, prioritizing customers, hiring to fill a pressing need, and being very selective about ownership. And yet how rare it feels in Silicon Valley, especially in the AI era. With all the money flying around, it’s easy to forget that you *can* take this path.",
+      "“I get there’s a compute crunch, but why do I have to fill out a pile of paperwork, beg to get off waitlists, or text 20 people for an invite in order to use a product?” I was asked by a turbopuffer customer—an up-and-coming hedge fund manager in New York—who contrasted the company with others in Silicon Valley which often make him feel he’s doing *them* a favor by using their products. “With turbopuffer, I feel like an actual customer. I use the product, I pay for it, it’s useful, and they help me when I need them.”",
+      "**Everyone works hard and ships a lot**, especially when it comes to customer needs, but the place lacks the frenetic, sprint-on-everything-all-the-time quality I see at other AI startups. People have room to focus on their work and the time to step out for their quarterly haircut or to pick up their kids from school. Some of this composure I sense can surely be attributed to the high talent bar and culture of end-to-end ownership. But another big piece of it is that the intensity is counterbalanced by a lot of silliness and genuine affection for one another."
+    ],
+    "last_highlighted_at": "2026-11-21T11:57:00.791Z",
+    "last_moved_at": "2026-12-21T09:35:50.289Z",
+    "location": "archive",
+    "readwise_id": "01m7vb63m6rjny3bamh88n3194",
+    "summary": "A love letter to turbopuffer, a new kind of AI company",
+    "title": "The Sane Asylum",
+    "url": "https://colossus.com/article/sane-asylum-turbopuffer/"
+  },
+  {
     "author": "Noah Smith",
     "category": "article",
     "date_group": "20 Dec 2026",
@@ -301,24 +319,6 @@
     "summary": "OPINION — Drones in Ukraine and in the War with Iran have made the surface of the earth a contested space. The U.S. has discovered that 1) air superiority and missile defense systems (THAAD, Patriot batteries) designed to counter tens/hundreds of aircraft and missiles is insufficient against asymmet...",
     "title": "Drones Are Changing Warfare And America Isn’t Ready",
     "url": "https://www.thecipherbrief.com/drones-changing-warfare"
-  },
-  {
-    "author": "Brie Wolfson",
-    "category": "article",
-    "date_group": "21 Nov 2026",
-    "highlights": [
-      "The Silicon Valley spirit has always been about thinking big, moving fast, delivering impact, and doing things our own way. But I fear this game is getting the best of us.",
-      "What strikes me about this way of building a company is its honesty: letting ambition grow alongside contact with the market, prioritizing customers, hiring to fill a pressing need, and being very selective about ownership. And yet how rare it feels in Silicon Valley, especially in the AI era. With all the money flying around, it’s easy to forget that you *can* take this path.",
-      "“I get there’s a compute crunch, but why do I have to fill out a pile of paperwork, beg to get off waitlists, or text 20 people for an invite in order to use a product?” I was asked by a turbopuffer customer—an up-and-coming hedge fund manager in New York—who contrasted the company with others in Silicon Valley which often make him feel he’s doing *them* a favor by using their products. “With turbopuffer, I feel like an actual customer. I use the product, I pay for it, it’s useful, and they help me when I need them.”",
-      "**Everyone works hard and ships a lot**, especially when it comes to customer needs, but the place lacks the frenetic, sprint-on-everything-all-the-time quality I see at other AI startups. People have room to focus on their work and the time to step out for their quarterly haircut or to pick up their kids from school. Some of this composure I sense can surely be attributed to the high talent bar and culture of end-to-end ownership. But another big piece of it is that the intensity is counterbalanced by a lot of silliness and genuine affection for one another."
-    ],
-    "last_highlighted_at": "2026-11-21T11:57:00.791Z",
-    "last_moved_at": "2026-11-21T16:16:07.203Z",
-    "location": "archive",
-    "readwise_id": "01m7vb63m6rjny3bamh88n3194",
-    "summary": "A love letter to turbopuffer, a new kind of AI company",
-    "title": "The Sane Asylum",
-    "url": "https://colossus.com/article/sane-asylum-turbopuffer/"
   },
   {
     "author": "Varun Gandhi",
