@@ -9996,9 +9996,11 @@
     "category": "article",
     "date_group": "08 Apr 2026",
     "highlights": [
-      "One of the interesting things about embryo screening is that average risk reduction doesn't always tell you the full story. Sometimes the risk reduction can be substantially larger or smaller than the numbers might suggest."
+      "One of the interesting things about embryo screening is that average risk reduction doesn't always tell you the full story. Sometimes the risk reduction can be substantially larger or smaller than the numbers might suggest.",
+      "First, any given human genome only differs from another along just 0.1-0.5% of its length (0.1% if you only count single base pair changes, 0.5% if you include structural variants such as regions where one person might have an extra copy of a gene).",
+      "SNP arrays are also fundamentally limited in their ability to detect rare variants, structural variants, and highly diverse parts of the human genome"
     ],
-    "last_highlighted_at": "2026-12-19T18:02:28.920Z",
+    "last_highlighted_at": "2026-12-23T18:31:06.149Z",
     "last_moved_at": "2026-04-08T13:43:50.122Z",
     "location": "new",
     "readwise_id": "01knpnbgka51mz9vqbaz98k084",
