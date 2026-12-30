@@ -1,5 +1,31 @@
 [
   {
+    "author": "",
+    "category": "article",
+    "date_group": "29 Dec 2026",
+    "highlights": [],
+    "last_highlighted_at": null,
+    "last_moved_at": "2026-12-29T10:31:28.314Z",
+    "location": "archive",
+    "readwise_id": "01mb0nnp93sg3t1bpy19fjpx87",
+    "summary": "The writer once ignored emotions and relied on logic, which left them feeling unhappy and incomplete. They learned to notice bodily feelings, name emotions, and listen to what those feelings reveal. This helped them feel more whole and manage overwhelming emotions.",
+    "title": "minding my own businessminding my own business minding my own business",
+    "url": "https://mantard.net/#books"
+  },
+  {
+    "author": "Rohan Routroy",
+    "category": "article",
+    "date_group": "29 Dec 2026",
+    "highlights": [],
+    "last_highlighted_at": null,
+    "last_moved_at": "2026-12-29T10:28:30.503Z",
+    "location": "archive",
+    "readwise_id": "01mb0n4nvxtrvt3tkeyfkce2zv",
+    "summary": "The author argues that *Artificial* presents AI and its founders in a shallow, one-sided way.  \nInstead of exploring complex questions, the film leans on fear and leaves viewers feeling hopeless.  \nThe author believes stories about AI should invite curiosity and courage, not despair.",
+    "title": "Superficial, also titled: My thoughts on the movie Artificial",
+    "url": "https://www.nothinginanutshell.com/superficial-also-titled-my-thoughts-on-the-movie-artificial/"
+  },
+  {
     "author": "High Caffeine Content",
     "category": "article",
     "date_group": "27 Dec 2026",
@@ -8914,6 +8940,19 @@
     "url": "https://nabeelqu.co/advice"
   },
   {
+    "author": "Kevin Kelly",
+    "category": "article",
+    "date_group": "30 Dec 2026",
+    "highlights": [],
+    "last_highlighted_at": null,
+    "last_moved_at": "2026-12-30T05:16:25.144Z",
+    "location": "new",
+    "readwise_id": "01mb2p1k5rachdg6gpn3t2h9ya",
+    "summary": "Kevin Kelly shares many bold predictions about technology, health, and society over the next decade or two. He expects slow progress in areas like humanoid robots and self-driving cars, but major changes in AI, medicine, and solar power. He stresses that predictions are often wrong, yet they can still spark useful ideas.",
+    "title": "Ridiculous Predictions",
+    "url": "https://kevinkelly.substack.com/p/ridiculous-predictions?utm_campaign=posts-open-in-app&triedRedirect=true"
+  },
+  {
     "author": "@lithos_graphein",
     "category": "article",
     "date_group": "24 Dec 2026",
@@ -9871,8 +9910,12 @@
     "author": "Paul Niehaus",
     "category": "article",
     "date_group": "17 Apr 2026",
-    "highlights": [],
-    "last_highlighted_at": null,
+    "highlights": [
+      "The second factor is that people living in extreme poverty typically face lower prices than we do. Among the 26 countries the World Bank currently classifies as low income, which collectively contain [44% of the world’s extremely poor people](https://blogs.worldbank.org/en/opendata/how-has-the-profile-of-extreme-poverty-changed-over-the-last-dec), the median ratio of the nominal exchange rate between local currency units and US dollars to the corresponding purchasing power conversion factor is roughly 3.1. If you don’t care to whom utils accrue, this creates an opportunity for arbitrage. You can triple the bang you get for your buck.",
+      "It starts with the observation that a dollar is worth much more to them than to us.",
+      "asking for donations ought, we felt, to run an RCT if it could, as a sort of due diligence. Running one would be a statement of intent."
+    ],
+    "last_highlighted_at": "2026-12-29T10:42:46.244Z",
     "last_moved_at": "2026-04-17T11:20:27.801Z",
     "location": "new",
     "readwise_id": "01kpdjqezkpjp83b8n4268p482",
