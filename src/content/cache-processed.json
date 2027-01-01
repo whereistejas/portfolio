@@ -1,5 +1,33 @@
 [
   {
+    "author": "Niko_McCarty",
+    "category": "article",
+    "date_group": "31 Dec 2026",
+    "highlights": [
+      "At least one group is working on something altogether more radical: a system to grow a fetus from embryo to birth *entirely* outside the womb, a concept known as *ectogenesis*. And while currently being developed under the guise of helping to rescue extinct or critically endangered species, such technology could have profound implications for the future of human reproduction.",
+      "At least five research groups are actively working on artificial womb technology to support babies born before week 24 of the 40-week full term — that crucial point at which the chances of survival fall dramatically (from 70 to 30 percent, according to [one study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9903864/#:~:text=Survival%20for%20infants%20born%20at,infants%20at%20periviable%20gestational%20age.)) and long term health complications are almost certain for those preemies who survive.",
+      "Scientists must synthetically replicate the process that encourages an embryo to grow a physical connection to its mother",
+      "they need to devise an artificial interface that replicates the complexities of the endometrium ... the system must be able to change scale as the embryo grows from the size of a grain of rice to a wriggling full-term infant.",
+      "such an environment must be able to mimic the complex mix of antibodies, hormones, growth factors and other important molecules transmitted to the developing fetus *in utero*.",
+      "According to the World Health Organization, complications related to preterm birth caused about [900,000 deaths](https://www.who.int/news-room/fact-sheets/detail/preterm-birth) in 2019, and even in the United States, where standards of care lead the rest of the world, about one-third of infants born at 24 weeks will die.",
+      "preemies still lack the “cheesy varnish” known as vernix caseosa (which forms primarily [during the last trimester of pregnancy](https://www.sciencedirect.com/topics/medicine-and-dentistry/vernix-caseosa)) that hydrates the skin, maintains pH, and contains various antimicrobial compounds. Their skin is also thinner, which makes them extremely vulnerable",
+      "For a human infant, the whole system needs to be smaller — from the tiny cannulas used to connect minuscule blood vessels to the oxygenators that work with extremely delicate blood flows and pressures. Get it wrong, and the system will create dangerous fluctuations in blood pressure. The cannulas could trigger what is known as umbilical spasm — the tendency for the arteries of the baby’s vascular lifeline to close tightly when injured or exposed to air. The miniaturized system must also be able to adapt to the rapid growth that will occur in the coming weeks when the baby will almost double in size.",
+      "Another major issue in human babies is blood clotting. Blood tends to coagulate when it comes into contact with foreign materials, and for life-support systems like ECMO to work in adults, the blood is typically thinned using drugs such as heparin.\n\nHowever, thinning the blood is risky for very premature babies as they are already at heightened risk of bleeding in the brain. In the delicate brains of babies younger than 28 weeks, a highly vascularized area known as the germinal matrix is underdeveloped and particularly susceptible to hemorrhage. Because this type of hemorrhage occurs in up to 20 percent of very [low-birth-weight preterm babies](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7536465/), pediatricians rarely provide ECMO to preemies younger than 29 or 30 weeks.",
+      "transferring the baby to the artificial womb poses several challenges. Chief among these is how to keep the baby in a fetal state, avoiding the physiological changes that are triggered when a baby is born and takes its first breath.",
+      "Scientists at the Eindhoven University of Technology have started to model one transfer technique that involves babies being delivered through the birth canal [straight into a fluid-filled “transfer pouch”](https://ddwtue.nl/projects/2023p-transfer-to-an-artificial-womb/) and another that pulls the baby straight into the pouch from the uterus via a cesarean incision.",
+      "Whichever model works best, the fact remains that transferring a baby into an enclosed, liquid-filled system while also providing medical care represents an entirely new paradigm for medical personnel working in this field, potentially adding risk for both mother and baby.",
+      "Kemp has concerns surrounding the lack of studies involving animals of comparable birth weight to the infants that would be the most likely candidates for this type of treatment.",
+      "Kemp also notes that none of the groups working on artificial wombs for premature babies are even *attempting* to replicate the complex immunological and hormonal signals that the developing fetus receives from its mother in the womb. The reason, disappointing as it seems, is that these signals are still too poorly understood — a recognition prompting some researchers to prefer the term “artificial placenta” in acknowledgment that their devices are really only providing mechanical life-support functions rather than replicating the complex chemical environment of a natural womb."
+    ],
+    "last_highlighted_at": "2026-12-31T14:13:50.249Z",
+    "last_moved_at": "2026-12-31T20:24:31.423Z",
+    "location": "archive",
+    "readwise_id": "01mb646rr4e7sw3sp9jrqhwm03",
+    "summary": "Researchers are developing artificial wombs to support extremely premature infants and solve the challenges of replicating the uterine environment. While promising, significant technological hurdles remain before these wombs can be tested on humans. If successful, this technology could change reproductive options for many, but ethical concerns and accessibility issues need to be addressed.",
+    "title": "To Be Born in a Bag",
+    "url": "https://www.lesswrong.com/posts/DukKZScCRndkWGy3e/to-be-born-in-a-bag"
+  },
+  {
     "author": "Mustafa Suleyman",
     "category": "tweet",
     "date_group": "30 Dec 2026",
@@ -9926,9 +9954,11 @@
     "highlights": [
       "The second factor is that people living in extreme poverty typically face lower prices than we do. Among the 26 countries the World Bank currently classifies as low income, which collectively contain [44% of the world’s extremely poor people](https://blogs.worldbank.org/en/opendata/how-has-the-profile-of-extreme-poverty-changed-over-the-last-dec), the median ratio of the nominal exchange rate between local currency units and US dollars to the corresponding purchasing power conversion factor is roughly 3.1. If you don’t care to whom utils accrue, this creates an opportunity for arbitrage. You can triple the bang you get for your buck.",
       "It starts with the observation that a dollar is worth much more to them than to us.",
-      "asking for donations ought, we felt, to run an RCT if it could, as a sort of due diligence. Running one would be a statement of intent."
+      "asking for donations ought, we felt, to run an RCT if it could, as a sort of due diligence. Running one would be a statement of intent.",
+      "American engineer and administrator Vannevar Bush. Bush, the great advocate for public research funding, suggested that we envision research problems on a spectrum, from “basic” to “applied.” He then [argued](https://nsf-gov-resources.nsf.gov/2023-04/EndlessFrontier75th_w.pdf) that many important basic questions were too far from commercialization to be taken up by the private sector. His latter, essential point was entirely right.",
+      "Historically, development work has seen fairly little “empowerment” in the sense I mean here, i.e. real transfers of decision-making rights. ... But individual people living in extreme poverty have certainly had little direct say. Money was spent on their behalf, but not at their behest."
     ],
-    "last_highlighted_at": "2026-12-29T10:42:46.244Z",
+    "last_highlighted_at": "2026-12-31T11:52:46.820Z",
     "last_moved_at": "2026-04-17T11:20:27.801Z",
     "location": "new",
     "readwise_id": "01kpdjqezkpjp83b8n4268p482",
